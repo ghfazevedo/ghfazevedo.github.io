@@ -4,7 +4,7 @@ label: Interactive CD-ROM · Português · 2008
 summary: An interactive CD-ROM on invertebrate zoology produced for undergraduate Zoology classes at UFMG — the original Flash program, now playable in the browser.
 date: 2008-04-16
 link_text: Open →
-weight: 7
+weight: 8
 lead: "Produced by Guilherme H. F. Azevedo · Coordinated by Prof. Mário de Maria · Departamento de Zoologia, ICB–UFMG · 2008"
 ---
 
