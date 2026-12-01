@@ -217,7 +217,7 @@ Line ending with two spaces␣␣          forces a line break (used in the home
 > Text of the note.
 ```
 
-Code blocks use three backticks, optionally with a language for colouring: ```` ```bash ````.
+Code blocks use three backticks, optionally with a language for colouring: ```` ```bash ```` ````.
 HTML is allowed inside Markdown (`unsafe: true` in `hugo.yaml`).
 
 ### 3.4 Hugo templates (files in `layouts/`)
